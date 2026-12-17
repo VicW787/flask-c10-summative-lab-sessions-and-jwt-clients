@@ -1,0 +1,23 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Flask instance folder
+instance/
+
+# Database files
+*.db
+
+# Python virtual environments
+.venv/
+venv/
+
+# Environment variables and secrets
+.env
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+
+# IDE settings
+.vscode/
